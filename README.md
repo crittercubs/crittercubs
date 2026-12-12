@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://files.catbox.moe/sosns6.jpg" />
+  <img src="https://files.catbox.moe/qydvs5.jpg" />
 <p align="center">
 <p align="center"> this is me
 <p align="center"> i like dandys world, overwatch, ddlc, MHA, ohshc, mlp and dinosaurs
